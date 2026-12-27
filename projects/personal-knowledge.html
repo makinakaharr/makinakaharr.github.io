@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Knowledge — a private reading and idea system built around books, questions, and connections.">
+  <title>Projects — Personal Knowledge | Maki</title>
+  <style>
+    :root{--paper:#f8f8f5;--ink:#30332e;--muted:#77796f;--line:#e4e3dc;--sage:#e5e9df;--accent:#a75c43}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+    nav{padding:27px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+    nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-size:13px}.brand{font-weight:600;margin:0}
+    main{max-width:1040px;margin:0 auto;padding:70px 8% 90px}
+    .eyebrow{font-size:10px;letter-spacing:.2em;color:var(--accent);font-weight:700}
+    h1{font-size:clamp(42px,7vw,76px);font-weight:400;letter-spacing:-.055em;line-height:1.04;margin:20px 0}
+    h1 em{font-family:Georgia,serif;font-weight:400;color:#7a8471}
+    .lead{max-width:650px;font-size:17px;line-height:1.8;color:var(--muted)}
+    .panel{margin-top:50px;padding:34px;background:#fff;border:1px solid var(--line);border-radius:8px}
+    .tag{display:inline-block;padding:7px 10px;background:var(--sage);border-radius:20px;font-size:10px;margin:0 6px 8px 0}
+    h2{font-size:25px;font-weight:400;margin:0 0 14px}p{line-height:1.8}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+    .item{border:1px solid var(--line);border-radius:7px;padding:19px;background:#fdfdfa}
+    .item h3{font-size:15px;margin:0 0 8px}.item p{font-size:13px;color:var(--muted);margin:0}
+    .flow{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:26px 0}
+    .flow span{padding:12px 15px;border:1px solid var(--line);background:#fff;border-radius:5px;font-size:12px}
+    .flow b{font-size:15px;color:var(--accent)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .button{display:inline-block;text-decoration:none;padding:12px 17px;border-radius:4px;background:var(--ink);color:white;font-size:12px}
+    .button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+    .note{font-size:11px;color:var(--muted);margin-top:18px}
+    footer{padding:27px 8%;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+    @media(max-width:650px){nav{padding:22px 6%}nav a{margin-left:12px}main{padding:50px 6% 65px}.panel{padding:22px}.grid{grid-template-columns:1fr}.flow{gap:6px}}
+  </style>
+</head>
+<body>
+  <nav><a class="brand" href="/">Maki's homepage</a><div><a href="/#about">About</a><a href="/#projects">Projects</a></div></nav>
+  <main>
+    <p class="eyebrow">PERSONAL PROJECT · KNOWLEDGE SYSTEM</p>
+    <h1>Personal <em>Knowledge</em></h1>
+    <p class="lead">A private reading and idea system designed to turn books into questions, connect insights across disciplines, and make knowledge useful beyond the page.</p>
+    <div class="panel">
+      <span class="tag">Reading log</span><span class="tag">Knowledge management</span><span class="tag">PWA concept</span><span class="tag">GitHub-backed</span>
+      <h2>Read. Think. Connect. Create.</h2>
+      <p>Rather than tracking only titles and page counts, Personal Knowledge captures the ideas, questions, and connections that emerge while reading. The goal is to build a personal knowledge garden that can grow into research, experiments, and creative work.</p>
+      <div class="flow"><span>Books</span><b>→</b><span>Ideas</span><b>→</b><span>Questions</span><b>→</b><span>Connections</span><b>→</b><span>New insights</span></div>
+      <div class="grid">
+        <div class="item"><h3>Library</h3><p>Keep a searchable record of books, reading status, notes, and reflections.</p></div>
+        <div class="item"><h3>Idea cards</h3><p>Capture reusable insights in your own words and link them to their sources.</p></div>
+        <div class="item"><h3>Knowledge connections</h3><p>Find unexpected relationships between economics, technology, psychology, and design.</p></div>
+        <div class="item"><h3>Reading DNA</h3><p>Explore how interests, questions, and thinking evolve over time.</p></div>
+      </div>
+      <p class="note">The reading library and personal notes are stored in a private repository. This page is a public project overview only; no private reading data is displayed here.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/makinakaharr/personal-knowledge" target="_blank" rel="noopener">View project repository ↗</a>
+        <a class="button secondary" href="/">Back to portfolio</a>
+      </div>
+    </div>
+  </main>
+  <footer>Research. Design. Build. · © 2026 Maki</footer>
+</body>
+</html>
